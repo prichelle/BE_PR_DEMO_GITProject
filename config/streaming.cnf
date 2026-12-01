@@ -3,6 +3,22 @@
 <IDataXMLCoder version="1.0">
   <record javaclass="com.wm.data.ISMemDataImpl">
     <array name="StreamingConfiguration" type="record" depth="1">
+      <record javaclass="com.wm.data.ISMemDataImpl">
+        <value name="name">BE_PR_DEMO_GITProject_project.be_pr_demo_git.streaming.connections:EmbeddedMessaging</value>
+        <value name="description">This is the default embedded messaging account</value>
+        <value name="package">BE_PR_DEMO_GITProject</value>
+        <value name="type">Universal Messaging</value>
+        <value name="clientId">EMce567025a445433c9c36849ee1804889</value>
+        <value name="enabled">false</value>
+        <value name="other_properties"></value>
+        <value name="dynamic_properties">jms.username=admin1
+jms.password=*****
+um.server.url=nhp://stage00-dev5312404-um-0.int-dev5312404.svc.cluster.local:9000/</value>
+        <value name="securityProtocol"></value>
+        <value name="truststoreAlias"></value>
+        <value name="keystoreAlias"></value>
+        <value name="keystoreKeyAlias"></value>
+      </record>
     </array>
   </record>
 </IDataXMLCoder>

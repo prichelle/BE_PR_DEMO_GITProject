@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">streamingAccount</value>
+  <value name="node_nsName">project.be_pr_demo_git.streaming.connections:EmbeddedMessaging</value>
+  <value name="node_pkg">BE_PR_DEMO_GITProject</value>
+  <value name="is_public">false</value>
+  <value name="assetId">BE_PR_DEMO_GITProject.project.be_pr_demo_git.streaming.connections:EmbeddedMessaging</value>
+  <value name="connectionName">EmbeddedMessaging</value>
+  <value name="description">This is the default embedded messaging account</value>
+  <value name="providerURI">nhp://stage00-dev5312404-um-0.int-dev5312404.svc.cluster.local:9000/</value>
+  <value name="clientId">EMce567025a445433c9c36849ee1804889</value>
+  <value name="securityProtocol"></value>
+  <value name="keystoreAlias"></value>
+  <value name="keystoreKeyAlias"></value>
+  <value name="truststoreAlias"></value>
+  <value name="additionalProperties"></value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">pierre.richelle@be.ibm.com</value>
+    <value name="modifiedBy">pierre.richelle@be.ibm.com</value>
+    <value name="createdDate">2026-12-01T10:10:32.480906444Z</value>
+    <value name="lastModifiedDate">2026-12-01T10:10:32.480906444Z</value>
+  </record>
+</Values>
